@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#BAE6FD"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <path d="M0 400 Q130 330 256 380 T512 370 V512 H0Z" fill="#86D46B"/>
+  <circle cx="420" cy="92" r="46" fill="#FFE066"/>
+  <g transform="translate(76 56) scale(2.8)"><g transform="translate(0 16)">
+  <g transform="translate(50 118) rotate(-25)"><path d="M-3 -10 L-3 0 M3 -10 L3 0" stroke="#3B2F2F" stroke-width="3.5" stroke-linecap="round"/><path d="M-9 0 Q-10 6 -4 6 Q0 9 4 6 Q11 6 10 0 Q5 -3 0 -2 Q-5 -3 -9 0Z" fill="#FF922B" stroke="#3B2F2F" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(76 118) rotate(25)"><path d="M-3 -10 L-3 0 M3 -10 L3 0" stroke="#3B2F2F" stroke-width="3.5" stroke-linecap="round"/><path d="M-9 0 Q-10 6 -4 6 Q0 9 4 6 Q11 6 10 0 Q5 -3 0 -2 Q-5 -3 -9 0Z" fill="#FF922B" stroke="#3B2F2F" stroke-width="3" stroke-linejoin="round"/></g>
+  <path d="M30 70 Q14 58 18 48 Q28 56 40 60Z" fill="#FFD43B" stroke="#3B2F2F" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="62" cy="82" rx="38" ry="29" fill="#FFD43B" stroke="#3B2F2F" stroke-width="3.5"/>
+  <ellipse cx="70" cy="90" rx="24" ry="15" fill="#FFF3BF" opacity="0.9"/>
+  <path d="M34 74 Q44 58 62 58" stroke="#fff" stroke-width="4" fill="none" opacity="0.35" stroke-linecap="round"/>
+  <path d="M44 72 Q30 44 46 40 Q58 48 60 72Z" fill="#F59F00" stroke="#3B2F2F" stroke-width="3" stroke-linejoin="round"/>
+  <g transform="translate(0 0)">
+    <circle cx="80" cy="44" r="27" fill="#FFD43B" stroke="#3B2F2F" stroke-width="3.5"/>
+    <path d="M62 30 Q70 20 84 19" stroke="#fff" stroke-width="4" fill="none" opacity="0.4" stroke-linecap="round"/>
+    <path d="M76 18 Q72 6 82 4 Q78 12 86 10 Q84 16 80 19Z" fill="#FFD43B" stroke="#3B2F2F" stroke-width="3" stroke-linejoin="round"/>
+    <ellipse cx="92" cy="56" rx="6.5" ry="4" fill="#FF8FA3" opacity="0.65"/>
+    <path d="M79 44 Q87 34 95 44" fill="none" stroke="#3B2F2F" stroke-width="4" stroke-linecap="round"/>
+    <path d="M98 47 Q112 42 121 48 Q112 52 99 51Z" fill="#FF922B" stroke="#3B2F2F" stroke-width="3" stroke-linejoin="round"/><path d="M99 54 Q110 56 117 60 Q108 64 98 59Z" fill="#FF922B" stroke="#3B2F2F" stroke-width="3" stroke-linejoin="round"/><path d="M99 51 Q106 54 99 55Z" fill="#C2410C"/>
+  </g>
+  
+</g></g>
+</svg>
